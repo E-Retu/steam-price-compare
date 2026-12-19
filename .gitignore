@@ -1,0 +1,13 @@
+# build output
+Steam Price Compare.exe
+*.exe
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+venv/
+
+# private
+.deepseek/
+.claude/
